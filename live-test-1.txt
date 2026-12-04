@@ -1,0 +1,3 @@
+GitHub-Manager live test file
+Created by the comprehensive live test, 2026-12-05.
+Second line for the edit test.
